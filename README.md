@@ -1,23 +1,42 @@
-# Hey, I'm Omar Hany 👋
-Cyber Security & Networks Student at The British University in Egypt (BUE) | Full-Stack Developer 
+# Hi, I'm Omar Hany 👋
 
-I am a senior student at The British University in Egypt (BUE), graduating in 2027. I am currently completing a technical internship within the IT Department at the BUE, gaining cross-functional experience in networking, cybersecurity, and software development.
+**Cyber Security & Networks student at The British University in Egypt (BUE) · Full-stack developer**
 
-### Current Focus
-- **Internship:** IT Department Technical Intern @ BUE (Networking, Security, Development)
-- **Certification:** Actively preparing for the AWS Solutions Architect – Associate exam
-- **Continuous Learning:** Solving daily algorithmic problems (NeetCode 150)
+Senior student, graduating in 2027. I design and secure networks, test web applications for vulnerabilities, and build cloud and web apps.
 
-### Technical Proficiencies
-- **Languages:** Python, Java, JavaScript, C/C++, SQL, Bash
-- **Cybersecurity & Networking:** Penetration Testing, Kali Linux, Burp Suite, Nmap, Wireshark, Cisco Packet Tracer, VLANs, OSPF, ACLs
-- **Web Development:** React, Tailwind CSS, Supabase, HTML/CSS, java script
-- **Tools:** Git/GitHub, Docker, Linux, MySQL, Figma, Jira
+### Featured projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Threat Intelligence Dashboard](https://github.com/omarr112434/threat-intel-dashboard) | Live CVE feed with search, a watchlist and severity charts | Next.js, React, TypeScript |
+| [OWASP Juice Shop penetration test](https://github.com/omarr112434/owasp-juiceshop-pentest) | Full pentest report: 36+ challenges across the OWASP Top 10 | Kali Linux, Burp Suite, Nmap |
+| [Recipe Organizer (team cloud project)](https://github.com/omarr112434/recipe-organizer-meal-plan) | Serverless meal planner. I built the [Meal Plan and Shopping List service](https://github.com/omarr112434/meal-plan-service) | AWS Lambda, API Gateway, DynamoDB, GitHub Actions |
+| [University building LAN](https://github.com/omarr112434/university-lan-cisco-packet-tracer) | Three-layer, multi-VLAN LAN with DHCP, DNS, FTP and WPA2 Wi-Fi | Cisco Packet Tracer |
+| [AI routing in MANETs](https://github.com/omarr112434/ai-routing-manet-research) | Research review: deep RL with GNNs vs Random Forest vs AODV | Literature review |
+
+### Experience
+
+- **Technical Intern, IT Department, BUE**: networking, security and development (completed)
+
+### Currently
+
+- Preparing for the **AWS Solutions Architect – Associate** exam
+- Practising algorithms with NeetCode 150
+
+### Skills
+
+- **Security & networking:** penetration testing, Kali Linux, Burp Suite, Nmap, Wireshark, Cisco Packet Tracer, VLANs, OSPF, ACLs
+- **Cloud:** AWS (Lambda, API Gateway, DynamoDB, Secrets Manager), Docker
+- **Languages:** Python, Java, JavaScript, TypeScript, C/C++, SQL, Bash
+- **Web:** React, Next.js, Tailwind CSS, Supabase
+- **Tools:** Git, GitHub Actions, Linux, MySQL, Figma, Jira
 
 ### Certifications
-- AWS Solutions Architect – Associate (Expected Oct 2026)
+
 - ISC2 Certified in Cybersecurity (CC)
 - ITI Ethical Hacking
 - ITI Computer Network Fundamentals
 
-[LinkedIn Profile](https://linkedin.com/in/omar-hany-642aa7300) | oh24237@gmail.com
+### Contact
+
+[LinkedIn](https://linkedin.com/in/omar-hany-642aa7300) · oh24237@gmail.com
