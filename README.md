@@ -13,6 +13,7 @@ Senior student, graduating in 2027. I design and secure networks, test web appli
 | [ABC Associates enterprise network](https://github.com/omarr112434/abc-network-design) · team of 3 | Six-site network with 291 devices: hub-and-spoke WAN, VLANs, STP, ACLs, ASA firewall, RADIUS. I built the topology and cabling | Cisco Packet Tracer |
 | [BUE Student Feedback Portal](https://github.com/omarr112434/bue-feedback-portal) · [live demo](https://bue-feedback-portal.vercel.app) | Students rate modules and instructors; admins see everything in one dashboard. Role-based access with row-level security | React, TypeScript, Supabase, Lovable |
 | [Recipe Organizer](https://github.com/omarr112434/recipe-organizer-meal-plan) · team cloud project | Serverless meal planner. I built the [Meal Plan and Shopping List service](https://github.com/omarr112434/meal-plan-service) | AWS Lambda, API Gateway, DynamoDB, GitHub Actions |
+| [Clinic and store simulation](https://github.com/omarr112434/clinic-and-store-simulation) · course project | Discrete-event simulation of a clinic queue and an appliance store's inventory, with confidence intervals and goodness-of-fit tests | Java, Swing |
 
 **More:** [University building LAN](https://github.com/omarr112434/university-lan-cisco-packet-tracer) (multi-VLAN LAN with DHCP, DNS, FTP and WPA2 Wi-Fi) · [AI routing in MANETs](https://github.com/omarr112434/ai-routing-manet-research) (research review: deep RL with GNNs vs Random Forest vs AODV)
 
