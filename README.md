@@ -42,9 +42,9 @@ Senior student, graduating in 2027. I design and secure networks, test web appli
 
 ### Certifications
 
-- ISC2 Certified in Cybersecurity (CC)
 - ITI Ethical Hacking
 - ITI Computer Network Fundamentals
+- ISC2 Candidate, preparing for Certified in Cybersecurity (CC)
 
 ### Contact
 
