@@ -10,6 +10,7 @@ Senior student, graduating in 2027. I design and secure networks, test web appli
 |---|---|---|
 | [Threat Intelligence Dashboard](https://github.com/omarr112434/threat-intel-dashboard) | Live CVE feed with search, a watchlist and severity charts | Next.js, React, TypeScript |
 | [OWASP Juice Shop penetration test](https://github.com/omarr112434/owasp-juiceshop-pentest) | Full pentest report: 36+ challenges across the OWASP Top 10 | Kali Linux, Burp Suite, Nmap |
+| [University security architecture](https://github.com/omarr112434/university-security-design) | Risk assessment and layered security design for a university: SIEM, EDR, IDS/IPS, MFA, an incident response plan and a budget | NIST CSF, ISO 27001, Defense in Depth |
 | [ABC Associates enterprise network](https://github.com/omarr112434/abc-network-design) · team of 3 | Six-site network with 291 devices: hub-and-spoke WAN, VLANs, STP, ACLs, ASA firewall, RADIUS. I built the topology and cabling | Cisco Packet Tracer |
 | [BUE Student Feedback Portal](https://github.com/omarr112434/bue-feedback-portal) · [live demo](https://bue-feedback-portal.vercel.app) | Students rate modules and instructors; admins see everything in one dashboard. Role-based access with row-level security | React, TypeScript, Supabase, Lovable |
 | [Recipe Organizer](https://github.com/omarr112434/recipe-organizer-meal-plan) · team cloud project | Serverless meal planner. I built the [Meal Plan and Shopping List service](https://github.com/omarr112434/meal-plan-service) | AWS Lambda, API Gateway, DynamoDB, GitHub Actions |
@@ -19,7 +20,7 @@ Senior student, graduating in 2027. I design and secure networks, test web appli
 
 ### Team security work
 
-- **Juice Shop attack and remediation** (team of 4): my part was Sensitive Data Exposure. I locked down the `/ftp` file server (confidential document and poison-null-byte backup) and replaced MD5 password hashing with bcrypt ([merged PR #3](https://github.com/shehta327/vuln-machine/pull/3)).
+- **Juice Shop attack and remediation** (team of 4): my part was Sensitive Data Exposure. I locked down the `/ftp` file server (confidential document and poison-null-byte backup) and added bcrypt password-hashing functions ([merged PR #3](https://github.com/shehta327/vuln-machine/pull/3)).
 
 ### Experience
 
